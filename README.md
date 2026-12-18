@@ -1,6 +1,6 @@
 # Python Programming Practical Assignment
 
-A collection of Python programming practicals covering fundamental concepts, data structures, functions, object-oriented programming, file handling, data processing, and data visualization.
+A collection of Python programming practicals covering fundamental concepts, strings, tuples, functions, recursion, object-oriented programming, file handling, data processing, and data visualization.
 
 ---
 
@@ -18,7 +18,7 @@ A collection of Python programming practicals covering fundamental concepts, dat
 
 ## Practical Programs
 
-The assignment contains five units. Two programs have been selected and implemented from each unit.
+Two programs have been selected and implemented from each of the five units, making a total of ten practical programs.
 
 ### Unit 1 – Python Fundamentals, Strings & Tuples
 
@@ -27,7 +27,7 @@ The assignment contains five units. Two programs have been selected and implemen
 | Q1.2 | Text Forensics & Password Policy Auditor |
 | Q1.3 | Immutable Student Gradebook Analytics |
 
-**Concepts Covered:** Strings, slicing, string methods, conditional statements, tuples, loops, tuple unpacking and formatting.
+**Concepts Covered:** Strings, slicing, string methods, conditional statements, tuples, loops, tuple unpacking and string formatting.
 
 ### Unit 2 – Python Collections, Modules & Functions
 
@@ -36,7 +36,7 @@ The assignment contains five units. Two programs have been selected and implemen
 | Q2.2 | Functional Data Pipeline & Recursive Toolkit |
 | Q2.3 | Fault-Tolerant Scientific Calculator & Logger |
 
-**Concepts Covered:** Functions, recursion, lambda, map(), filter(), modules, mathematical operations and exception handling.
+**Concepts Covered:** Functions, recursion, lambda expressions, map(), filter(), mathematical operations, modules and exception handling.
 
 ### Unit 3 – Object-Oriented Programming
 
@@ -47,7 +47,7 @@ The assignment contains five units. Two programs have been selected and implemen
 
 **Concepts Covered:** Classes, objects, constructors, inheritance, method overriding, polymorphism, encapsulation, static methods and class methods.
 
-### Unit 4 – File Handling & Introduction to NumPy
+### Unit 4 – File Handling & Structured Data Processing
 
 | Question | Program |
 |---|---|
@@ -82,9 +82,10 @@ The assignment contains five units. Two programs have been selected and implemen
 ## Repository Structure
 
 ```text
-Python-Practical-Ritik-Kumar-Singh-RU-25-11184/
+Python-Practical/
 │
 ├── README.md
+├── LICENSE
 ├── requirements.txt
 │
 ├── Unit_1/
@@ -130,16 +131,17 @@ Python-Practical-Ritik-Kumar-Singh-RU-25-11184/
 - Python 3.10 or above
 - Visual Studio Code
 - Python extension for VS Code
+- Git
 
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/Python-Practical-Ritik-Kumar-Singh-RU-25-11184.git
+git clone https://github.com/ritikksingh234/Python-Practical.git
 ```
 
 ### 3. Open the Project
 
-Open the downloaded project folder in Visual Studio Code.
+Open the cloned `Python-Practical` folder in Visual Studio Code.
 
 ### 4. Install Dependencies
 
@@ -149,31 +151,39 @@ python -m pip install -r requirements.txt
 
 ### 5. Run a Practical
 
-Example:
+For example, to execute the first selected program of Unit 1:
 
 ```bash
 python Unit_1/Q1_2_text_forensics_password_auditor.py
 ```
 
-Replace the file path with the practical you want to execute.
+To execute another practical, use its corresponding Python file path.
 
 ---
 
 ## Output & Reports
 
-The repository includes supporting datasets and generated outputs.
+The repository also contains supporting datasets and generated output files.
 
-- Text-based reports from file handling programs.
-- CSV, JSON, XML and HTML data files.
+- Text-based reports generated through file handling programs.
+- CSV, JSON, XML and HTML files.
 - Cleaned sales datasets.
 - Student performance analysis.
-- Three high-resolution PNG visualization charts.
+- Three PNG charts generated using Matplotlib:
+  - Subject Average Bar Chart
+  - Grade Distribution Pie Chart
+  - Percentage Histogram
 
 ---
 
-## Submission
+## Submission Details
 
-This repository contains the ten practical programs selected according to the unit-wise assignment requirements.
+This repository contains ten Python practical programs, with two selected questions from each unit, along with the required supporting datasets and generated output files.
 
 **Submitted By:** Ritik Kumar Singh  
-**Roll Number:** RU-25-11184
+**Roll Number:** RU-25-11184  
+**GitHub Repository:** https://github.com/ritikksingh234/Python-Practical
+
+---
+
+*Python Programming Practical Assignment – 2026*
