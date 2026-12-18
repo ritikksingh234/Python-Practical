@@ -182,7 +182,7 @@ This repository contains ten Python practical programs, with two selected questi
 
 **Submitted By:** Ritik Kumar Singh  
 **Roll Number:** RU-25-11184  
-**GitHub Repository:** https://github.com/ritikksingh234/Python-Practical
+**GitHub Repository:** [https://github.com/ritikksingh234/Python-Practical](https://github.com/ritikksingh234/Python-Practical.git)
 
 ---
 
